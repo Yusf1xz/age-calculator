@@ -18,7 +18,7 @@ int main()
     // 🎨 Set Console Encoding To UTF-8 (Windows only)
     system("chcp 65001 > nul");
 
-    // 
+    //
     long long age, age_in_days, age_in_hours, age_in_minutes, age_in_seconds;
 
     // ---------- Title box ----------
@@ -47,12 +47,12 @@ int main()
     cout << "╔══════════════════════════════╗" << endl;
     cout << "║           RESULT             ║" << endl;
     cout << "╠══════════════════════════════╣" << endl << endl;
-    cout << "  🎈 Years   : " << age << endl << endl;
-    cout << "  📅 Days    : " << age_in_days << endl << endl;
-    cout << "  ⏰ Hours   : " << age_in_hours << endl << endl;
-    cout << "  ⏱️ Minutes : " << age_in_minutes << endl << endl;
-    cout << "  ⚡ Seconds : " << age_in_seconds << endl << endl;
-    cout << "╚══════════════════════════════╝" << endl
+    cout << "  🎈 Years   : " << age << " Years"<< endl << endl;
+    cout << "  📅 Days    : " << age_in_days << " Days"<< endl << endl;
+    cout << "  ⏰ Hours   : " << age_in_hours << " Hours" << endl << endl;
+    cout << "  ⏱️ Minutes : " << age_in_minutes << " Minutes" << endl << endl;
+    cout << "  ⚡ Seconds : " << age_in_seconds << " Seconds" << endl << endl;
+    cout << "╚══════════════════════════════════╝" << endl
          << endl << endl;
 
     // ---------- for loop: one cake for every 10 years ----------
