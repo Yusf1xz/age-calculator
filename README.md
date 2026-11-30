@@ -25,7 +25,7 @@ Results are approximate (a year = 365 days, leap years are ignored).
 
 ## ▶️ How to Run
 ```bash
-g++ main.cpp -o age
+g++ Age_Calculator/main.c++ -o age
 ./age
 ```
 
