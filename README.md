@@ -20,8 +20,8 @@ A console program that converts your **age in years** into **days, hours, minute
 Results are approximate (a year = 365 days, leap years are ignored).
 
 ## 📸 Screenshots
-![Screenshot 1](Screenshot/Screenshot%202026-11-29%20001847.png)
-![Screenshot 2](Screenshoot/Screenshot%202026-11-29%20001901.png)
+![Screenshot 1](Age_Calculator/ScreenShots/Screenshot%202026-11-29%20001847.png)
+![Screenshot 2](Age_Calculator/ScreenShots/Screenshot%202026-11-29%20001901.png)
 
 ## ▶️ How to Run
 ```bash
